@@ -1,2 +1,1 @@
-Head Developer: 0xB01b (tatapuchi)
-Developer: Rorylinnane
+Made by 0xBo1b and rorylinanne
