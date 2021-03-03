@@ -1,7 +1,7 @@
 # Table of Contents
 [[Home]]
 
-## Fields
+## Field Of Study
 <details><summary>Languages</summary>
 
 * [[Languages]]
@@ -44,4 +44,19 @@
 
 </details>
 
-## 
+## Items
+<details><summary>IDEs</summary>
+
+</details>
+
+<details><summary>Websites</summary>
+
+</details>
+
+<details><summary>Subscriptions</summary>
+
+</details>
+
+<details><summary>Hardware</summary>
+
+</details>
