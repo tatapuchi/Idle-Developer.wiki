@@ -1,1 +1,1 @@
-Made by 0xBo1b and rorylinanne
+Made by 0xB01b(tatapuchi) and rorylinanne
