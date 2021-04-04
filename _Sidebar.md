@@ -2,7 +2,7 @@
 [[Home]]
 
 # Architecture
-[[Solution overview]]
+[[Solution overview]] <br/>
 [[DataAccess]]
 
 ## Field Of Study
