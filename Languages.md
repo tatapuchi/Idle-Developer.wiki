@@ -33,4 +33,29 @@ It has a number of basic properties to it.
 
 ---
 
+#### Miscellaneous Properties
+
 **`Cost:`** Every language should also have a cost (in player XP) to unlock that language, this could be scaled with a multiplier that depends on the player's level, to make it harder to unlock more languages as the game progresses  
+
+---
+
+Language is probably the simplest of all the fields of study, this is due to the fact that there are not really any "requirements" to unlock a language, unlike a framework, where you need to know the required languages to be able to unlock it. 
+
+Languages may affect other languages, for example, learning C# to a certain degree of proficiency may result in a buff effect for all .NET languages and frameworks, this would simply be done by having a Buff object (say DotNetBuff) in our C# subclass that takes in the required level for it to activate, and that would be it. The languages and frameworks would already have this Buff in their Buffs list so they would be affected by it.
+
+```csharp
+public class CSharp: LanguageBase
+{
+    public override string Name {get; set;} // Set to "C#"
+    public override string Description {get; set;} // Set to "A .NET language"
+    public override Difficulties Difficulty {get; set;} // Set to Difficulties.Medium
+    public override float SpeedMult {get; set;} // Set to 0.3f
+    public override float XPMult {get; set;} // Set to 0.6f
+    public override List<BuffBase> Buffs {get; set;} // Set to contain DotNetBuff, LanguagesBuff
+    public override int XP {get; set;} // Set to 0
+    public override int Level {get; set;} // Set to 1
+    public override string Grade {get; set;} // Set to "F"
+    public override int Cost {get; set;} // Set to 500
+
+}
+```
