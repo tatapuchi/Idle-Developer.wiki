@@ -1,9 +1,9 @@
 # Table of Contents
 [[Home]]
 
+#Architecture
 <details>
-<summary>Architecture</summary>
-* [[Solution overview]]
+<summary>Solution overview</summary>
 </details>
 
 ## Field Of Study
