@@ -1,5 +1,5 @@
 The base class for all Models is the abstract class `ModelBase`.
-This defines properties which are common for all Models such as ID which is decorated by an `AutoIncrement` attribute.
+This defines properties which are common for all Models such as ID which is decorated by an `AutoIncrement` attribute. <br/>
 ![image](https://user-images.githubusercontent.com/35541212/113522858-36b5ee80-95a4-11eb-962d-e5e9112f1084.png)
 
 The different types which are distincted are:
@@ -11,10 +11,10 @@ The different types which are distincted are:
 
 As an abstract base class we will use `LanguageBase`. <br/>
 This implements few interfaces. <br/>
-It is important that some interface members are re-defined as abstract members.
+It is important that some interface members are re-defined as abstract members. <br/>
 ![image](https://user-images.githubusercontent.com/35541212/113522916-ac21bf00-95a4-11eb-80ad-1294fe34e572.png)
 
 Every concretion will implement the abstract re-defined members and initialize it with read only values. <br/>
 This concept can be easily applied to other languages as well. <br/>
-Adding new languages is easy. Just subclass from `LanguageBase`, override the properties and assign values.
+Adding new languages is easy. Just subclass from `LanguageBase`, override the properties and assign values. <br/>
 ![image](https://user-images.githubusercontent.com/35541212/113522951-f3a84b00-95a4-11eb-9fd1-5bea69cd7641.png)
