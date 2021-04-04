@@ -49,12 +49,15 @@ public class CSharp: LanguageBase
     public override string Name {get; set;} // Set to "C#"
     public override string Description {get; set;} // Set to "A .NET language"
     public override Difficulties Difficulty {get; set;} // Set to Difficulties.Medium
+
     public override float SpeedMult {get; set;} // Set to 0.3f
     public override float XPMult {get; set;} // Set to 0.6f
     public override List<BuffBase> Buffs {get; set;} // Set to contain DotNetBuff, LanguagesBuff
+
     public override int XP {get; set;} // Set to 0
     public override int Level {get; set;} // Set to 1
     public override string Grade {get; set;} // Set to "F"
+
     public override int Cost {get; set;} // Set to 500
 
 }
