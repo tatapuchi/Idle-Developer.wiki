@@ -2,9 +2,7 @@
 [[Home]]
 
 # Architecture
-<details>
-<summary>Solution overview</summary>
-</details>
+[[Solution overview]]
 
 ## Field Of Study
 <details><summary>Languages</summary>
