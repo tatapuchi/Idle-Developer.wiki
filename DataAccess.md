@@ -2,14 +2,13 @@ The base class for all Models is the abstract class `ModelBase`.
 This defines properties which are common for all Models such as ID which is decorated by an `AutoIncrement` attribute. <br/>
 ![image](https://user-images.githubusercontent.com/35541212/113522858-36b5ee80-95a4-11eb-962d-e5e9112f1084.png)
 
+There are also some types and interfaces declared. <br/>
+![image](https://user-images.githubusercontent.com/35541212/113523200-ab8a2800-95a6-11eb-91ab-ed5308544cf9.png)
+
 The different types which are distinguish are:
 - Languages
 - Frameworks
 - Tools
-
-There are also some types and interfaces declared. <br/>
-![image](https://user-images.githubusercontent.com/35541212/113523200-ab8a2800-95a6-11eb-91ab-ed5308544cf9.png)
-
 
 # Languages
 
