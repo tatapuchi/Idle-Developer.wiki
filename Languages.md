@@ -1,5 +1,4 @@
-A language is a programming language that you can learn.
-It has a number of basic properties to it.
+A language is a programming language that you can learn. It has a number of basic properties to it.
 
 ---
 #### Descriptive Properties
@@ -66,3 +65,24 @@ public class CSharp: LanguageBase
 
 }
 ```
+
+**Major Languages:**
+* HTML
+* CSS
+* JavaScript
+* PHP
+* Python
+* Ruby
+
+* Kotlin
+* Swift
+* Objective C
+
+* C++
+* Java
+* C#
+
+* C
+* x86
+
+
