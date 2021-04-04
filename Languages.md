@@ -94,6 +94,7 @@ As shown above, languages can be organized into a couple main categories, some f
 * App Development
 * Game Development
 * General Purpose
+* Low Level
 
 However there is no real need to categorize them as such, because there are not that many languages and really this would only be used descriptively.
 However we should mention these categories in the descriptions of the languages, so we can provide a shred of actual information along with whatever jokes and sarcasm goes into the descriptions.
