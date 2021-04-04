@@ -22,3 +22,13 @@ This concept can be easily applied to other languages as well. <br/>
 Adding new languages is easy. Just subclass from `LanguageBase`, override the properties and assign values. <br/>
 ![image](https://user-images.githubusercontent.com/35541212/113523023-8d6ff800-95a5-11eb-804a-c5f6fbeb0f73.png)
 
+A code example of creating a new language:
+```cs
+public class NewLanguage : LanguageBase
+{
+    public override string Name => nameof(NewLanguage); // or use a string as some class names cant be used like (C++)
+    public override string Description => "This is a super new and cool language ;)";
+    public override Difficulty => Difficulty.Hard;
+    public override int Cost => 100;
+}
+```
