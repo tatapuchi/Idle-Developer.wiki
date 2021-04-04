@@ -1,6 +1,6 @@
 # Table of Contents
 [[Home]]
-[[Architecture]]
+* [[Architecture]]
 
 ## Field Of Study
 <details><summary>Languages</summary>
