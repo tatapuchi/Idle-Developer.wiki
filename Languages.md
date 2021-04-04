@@ -45,6 +45,8 @@ Language is probably the simplest of all the fields of study, this is due to the
 
 Languages may affect other languages, for example, learning C# to a certain degree of proficiency may result in a buff effect for all .NET languages and frameworks, this would simply be done by having a Buff object (say DotNetBuff) in our C# subclass that takes in the required level for it to activate, and that would be it. The languages and frameworks would already have this Buff in their Buffs list so they would be affected by it. Validation logic for the required level of a language could also be placed around the Buff object, such that it only get instantiated if the condition is met (eg: C# is at level 10 or above)
 
+Buffs essentially provide a really easy way to implement game mechanics, such as increased XP and speed of sessions as you progress, learn similar languages/frameworks, buy items, learn tools, finish projects, etc. This will allow us to keep game mechanics simple and clean.
+
 ```csharp
 public class CSharp: LanguageBase
 {
