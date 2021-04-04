@@ -2,7 +2,8 @@
 [[Home]]
 
 <details>
-* [[Architecture]]
+<summary>Architecture</summary>
+* [[Solution overview]]
 </details>
 
 ## Field Of Study
