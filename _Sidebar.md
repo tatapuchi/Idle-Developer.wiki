@@ -1,7 +1,7 @@
 # Table of Contents
 [[Home]]
 
-#Architecture
+# Architecture
 <details>
 <summary>Solution overview</summary>
 </details>
