@@ -17,4 +17,5 @@ It is important that some interface members are re-defined as abstract members. 
 Every concretion will implement the abstract re-defined members and initialize it with read only values. <br/>
 This concept can be easily applied to other languages as well. <br/>
 Adding new languages is easy. Just subclass from `LanguageBase`, override the properties and assign values. <br/>
-![image](https://user-images.githubusercontent.com/35541212/113522951-f3a84b00-95a4-11eb-9fd1-5bea69cd7641.png)
+![image](https://user-images.githubusercontent.com/35541212/113523023-8d6ff800-95a5-11eb-804a-c5f6fbeb0f73.png)
+
