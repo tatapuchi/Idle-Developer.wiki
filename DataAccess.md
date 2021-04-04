@@ -7,6 +7,10 @@ The different types which are distinguish are:
 - Frameworks
 - Tools
 
+There are also some types and interfaces declared. <br/>
+![image](https://user-images.githubusercontent.com/35541212/113523200-ab8a2800-95a6-11eb-91ab-ed5308544cf9.png)
+
+
 # Languages
 
 As an abstract base class we will use `LanguageBase`. <br/>
