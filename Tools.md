@@ -14,7 +14,7 @@ A tool is a tool that you can learn in game, unlike languages and frameworks too
         public abstract ModelBase.Difficulty Difficulty { get; }
 
 
-        // Buff Properties
+        // Buff Properties (To Be Implemented)
         private float _xpMult = 1f;
         public float XPMult { get => _xpMult; set => _xpMult = value; }
         private float _speedMult = 1f;
