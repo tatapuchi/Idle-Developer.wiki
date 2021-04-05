@@ -1,4 +1,4 @@
-A tool is a tool that you can learn in game, unlike languages and frameworks tools can be free or proprietary. Meaning that they can either bought with player XP or Coins. In addition to this, another interesting feature of tools is the ability to upgrade to better versions (which may be propreitary), an example of this is going from `GitHub` --> `GitHub Pro` --> `GitHub Teams` --> `GitHub Enterprise` --> `GitHub One` 
+A tool is a tool that you can learn in game, unlike languages and frameworks tools can be free or proprietary. Meaning that they can either bought with player XP or Coins. In addition to this, another interesting feature of tools is the ability to upgrade to better versions (which may be propreitary), an example of this is going from `GitHub` --> `GitHub Pro` --> `GitHub Teams` --> `GitHub Enterprise` --> `GitHub One`, `IntelliJ Commmunity` --> `IntelliJ Ultimate`
 
 ```csharp
     public abstract class ToolBase : ModelBase, IDescriptive, IBuffing, IProgress, ICost
