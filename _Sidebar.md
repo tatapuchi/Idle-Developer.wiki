@@ -5,6 +5,8 @@
 [[Solution overview]] <br/>
 [[DataAccess]]
 
+## Views
+
 ## Information 
 
 #### Fields of study
