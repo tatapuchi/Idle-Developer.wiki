@@ -1,2 +1,2 @@
 
-Made by **0xB01b** `(tatapuchi)`  and **BrayanKhosravian**
+Made by **0xB01b** `(tatapuchi)`  and **Brayan Kn** `(BrayanKhosravian)`
