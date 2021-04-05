@@ -1,7 +1,7 @@
 # Table of Contents
 [[Home]]
 
-# Architecture
+## Architecture
 [[Solution overview]] <br/>
 [[DataAccess]]
 
