@@ -5,9 +5,15 @@
 [[Solution overview]] <br/>
 [[DataAccess]]
 
-## Field Of Study
+## Information (Field Of Study, Income Sources, Buffs)
 [[Languages]]
 
 [[Frameworks]]
 
 [[Tools]]
+
+[[Projects]]
+
+[[Jobs]]
+
+[[Buffs]]
