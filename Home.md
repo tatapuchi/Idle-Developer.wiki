@@ -12,4 +12,4 @@ On the right you should see a table of contents with numerous headings, so lets 
 
 * **`Views:`** This section contains information about the Idle.Views assembly, or in other words, the actual pages of the application. It explains how the pages look, where they lead to, their purpose, etc.
 
-* **`Informational:`** This section provides insight into the main concepts of this game, it explains what these concepts are, what they do and how exactly they are related to one another. This section also shows how game mechanics should work and is the first place new contributors to the project should go.
+* **`Information:`** This section provides insight into the main concepts of this game, it explains what these concepts are, what they do and how exactly they are related to one another. This section also shows how game mechanics should work and is the first place new contributors to the project should go.
