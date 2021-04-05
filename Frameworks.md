@@ -11,7 +11,7 @@ A framework is a code framework that you can learn. It has a number of basic pro
 
 ---
 
-#### Buff-Related Properties
+#### Buff-Related Properties `To be implemented`
 
 **`SpeedMult:`** A multiplier regarding how fast a learning session completes, can be scaled up or down depending on the framework, and is affected by buffs  
 
