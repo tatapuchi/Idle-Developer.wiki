@@ -2,10 +2,12 @@
 [[Home]]
 
 ## Architecture
-[[Solution overview]] <br/>
+[[Solution overview]]
+
 [[DataAccess]]
 
 ## Views
+[[Setup]]
 
 ## Information 
 
