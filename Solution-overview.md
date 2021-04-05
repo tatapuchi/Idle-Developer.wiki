@@ -7,35 +7,40 @@ The following package diagram explains the solution overview of all assemblies a
 The platforms package is basically a directory which includes executable projects. <br/>
 This folder includes two platform projects:
 - Idle.Android
-- Idle.iOS <br/>
-This projects have to reference Xamrarin.Forms. <br/>
+- Idle.iOS
+
+`These projects have to reference Xamarin.Forms.` <br/>
 
 
 # Idle
 
 This assembly is used to initialize and load the application. <br/>
 In other words to bootstrap the app. <br/>
-This project has to reference Xamarin.Forms. <br/>
+
+`This project has to reference Xamarin.Forms.` <br/>
 
 # Idle.Views
 
 In this assembly everything which is UI related is located. <br/>
-This includes: Views, Pages, CustomControls, Converters, Behaviors, ... <br/>
-This project has also to reference Xamarin.Forms. <br/>
+This includes: Views, Pages, CustomControls, Converters, Behaviors, ... 
+
+`This project has also to reference Xamarin.Forms.` <br/>
 
 # Idle.Logic
 
 This project is used to define the logic. <br/>
 Services and ViewModles are defined in this assembly. <br/>
-This layer also acts as a glue between the Idle.View and the Idle.DataAccess. <br/>
-It is important that this project should not reference Xamarin.Forms. <br/>
+This layer also acts as a glue between the Idle.View and the Idle.DataAccess.
+
+`It is important that this project should not reference Xamarin.Forms.` <br/>
 
 # [Idle.DataAccess](https://github.com/tatapuchi/Idle-Developer/wiki/DataAccess)
 
 This layer defines all Models and the logic for data persistence such as Repositories. <br/>
 The Models should not define any logic. <br/>
-The project reference count to other assemblies should be very minimal. <br/>
-It is important that this project should not reference Xamarin.Forms. <br/>
+The project reference count to other assemblies should be very minimal.
+
+`It is important that this project should not reference Xamarin.Forms.` <br/>
 
 # Idle.Framework
 
