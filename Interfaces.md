@@ -43,6 +43,8 @@ This interface is implemented by most models as its purpose is to provide inform
 
        public Difficulty Difficulty => Difficulty.Hard;
 
+       // The rest of the code has been omitted for brevity
+
    }
 ```
 
@@ -78,5 +80,16 @@ For `Jobs` the Grade progression would go `Jr. Dev` --> `Sr. Dev` --> ... --> `P
 For `Projects` the Grade progression would be randomized semantic versioning, eg: `v1.0.0` --> `v1.0.1` --> `v1.1.0` -> `v2.0.0` --> ... 
 
 ---
+
+This interface is also implemented by almost all models due to the fact that progression is a core mechanic in this, as well as most, games.
+However, these properties are meant to be initialized in concretions, however abstract base models may give default values to these properties.
+
+```csharp
+        public int XP { get; set; } = 0;
+
+        public int Level { get; set; } = 1;
+
+        public string Grade { get; set; } = "F";
+```
 
 
