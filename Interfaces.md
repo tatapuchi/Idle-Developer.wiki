@@ -29,9 +29,18 @@ This interface is implemented by most models as its purpose is to provide inform
 ```csharp
    public class ExampleLanguage: IDescriptive 
    {
-   public string Name => "ProLang";
-   public string Description => "The best programming language";
-   public Difficulty Difficulty => Difficulty.Hard;
+
+       public string Name => "ProLang";
+
+       public string Description => "The best programming language";
+
+       public Difficulty Difficulty => Difficulty.Hard;
+
    }
 ```
 
+
+## Progression
+**`IProgress`**
+
+This IProgress interface defines members for in-game progression (levelling and ranks)
