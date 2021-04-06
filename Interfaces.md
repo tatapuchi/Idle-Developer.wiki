@@ -29,6 +29,8 @@ The IDescriptive interface handles the descriptions of a `language`, `framework`
 `Easy` --> `Medium` --> `Hard` --> `Expert` --> `Nightmare`  
 These enums are also indicative of how fast you will progress in the field.
 
+---
+
 This interface is implemented by most models as its purpose is to provide information about concretions, eg: Information about a programming language.
 
 ```csharp
@@ -74,5 +76,7 @@ This IProgress interface defines members for in-game progression (levelling and 
 For `Languages`, `Frameworks` and `Tools` the Grade progression would go `F` --> `D` --> `C` --> `B` --> `A` --> `S` --> `S+` --> `S++`  
 For `Jobs` the Grade progression would go `Jr. Dev` --> `Sr. Dev` --> ... --> `Project Lead`  
 For `Projects` the Grade progression would be randomized semantic versioning, eg: `v1.0.0` --> `v1.0.1` --> `v1.1.0` -> `v2.0.0` --> ... 
+
+---
 
 
