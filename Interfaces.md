@@ -22,7 +22,12 @@ The IDescriptive interface handles the descriptions of a `language`, `framework`
 
 * **`Description:`** This is a string that provides the description of the concretion
 
+---
+
 * **`Difficulty:`** This is an enum that defines the difficulty of the concretion. 
+
+`Easy` --> `Medium` --> `Hard` --> `Expert` --> `Nightmare`  
+These enums are also indicative of how fast you will progress in the field.
 
 This interface is implemented by most models as its purpose is to provide information about concretions, eg: Information about a programming language.
 
