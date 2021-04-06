@@ -26,7 +26,8 @@ The IDescriptive interface handles the descriptions of a language, framework, to
 
 This interface is implemented by most models as its purpose is to provide information about concretions, eg: Information about a programming language.
 
-```public class ExampleLanguage: IDescriptive 
+```csharp
+   public class ExampleLanguage: IDescriptive 
    {
    public string Name => "ProLang";
    public string Description => "The best programming language";
