@@ -92,4 +92,5 @@ However, these properties are meant to be initialized in concretions, however ab
         public string Grade { get; set; } = "F";
 ```
 
-
+## Requirements
+**`IRequirement`**
