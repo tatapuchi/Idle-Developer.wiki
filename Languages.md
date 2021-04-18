@@ -1,5 +1,7 @@
 A language is a programming language that you can learn. It has a number of basic properties to it.
 
+Note: Some languages may only be available once the player has reached a certain level
+
 ---
 #### Descriptive Properties
 
