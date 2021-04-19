@@ -27,4 +27,5 @@
 [[Jobs]]
 
 #### Other
+[[Player]]
 [[Buffs]]
