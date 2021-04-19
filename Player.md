@@ -1,0 +1,1 @@
+The player class is what everything is centered around
