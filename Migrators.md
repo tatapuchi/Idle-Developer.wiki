@@ -1,0 +1,2 @@
+Right now Migrate() will create drop the table and create a new one if in debug mode. 
+LanguageRepository will instantiate the table with a basic list of languages as soon as Migrate() is called if the language in question is not present.
