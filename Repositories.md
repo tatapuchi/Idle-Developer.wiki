@@ -1,0 +1,1 @@
+Repositories are the classes that encapsulate the data access logic we need for performing basic CRUD operations on the database.
