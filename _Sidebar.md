@@ -12,6 +12,9 @@
 ## DataAccess
 [[Interfaces]]
 
+## Logic
+[[LanguageVMs]]
+
 ## Database
 [[Repositories]]
 
