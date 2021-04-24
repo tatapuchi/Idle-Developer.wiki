@@ -15,6 +15,8 @@
 ## Logic
 [[LanguageVMs]]
 
+[[RangeObservableCollection]]
+
 ## Database
 [[Repositories]]
 
