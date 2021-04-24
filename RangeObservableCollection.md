@@ -1,1 +1,1 @@
-RangeObservableCollection<T> is a subtype of ObservableCollection<T> that allows you to add a range of elements into the collection rather than doing so one by one.
+`RangeObservableCollection<T>` is a subtype of `ObservableCollection<T>` that allows you to add a range of elements into the collection rather than doing so one by one.
