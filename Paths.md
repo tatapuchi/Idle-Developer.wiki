@@ -4,6 +4,8 @@ It holds strings that represent the path to directories in our directory structu
 
 ## Members
 
+### Fields
+
 **`RootPath:`** This is the base path for our folder, it is where the directory structure branches off from.  
 `(eg: C:\Users\Person\Idle-Developer)`
 
@@ -13,3 +15,8 @@ It holds strings that represent the path to directories in our directory structu
 **`LanguageImagesPath:`** This is the subdirectory in the Image directory that holds images specific to in-game languages like C# and Java.  
 `(eg: C:\Users\Person\Idle-Developer\Images\Languages)`
 
+---
+
+### Properties
+
+**`GetPaths:`** An `IEnumerable<string>` containing the fields mentioned above.
