@@ -1,0 +1,1 @@
+This is a static class located in the Idle.Resources assembly
