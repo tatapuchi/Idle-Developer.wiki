@@ -1,0 +1,1 @@
+This is a type of class that is concerned with providing the paths in the solution `(Assembly.Folder.File)` to a certain Image file.
