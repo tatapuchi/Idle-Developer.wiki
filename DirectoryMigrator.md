@@ -1,2 +1,1 @@
-The `DirectoryMigrator` class is a Migrator class that serves to setup our directory structure for our resources on the user's machine.  
-It will create directories if the directories are not already present, so that the user's device is ready for our resources to be stored on it.
+The `DirectoryMigrator` class is a Migrator class that serves to setup our directory structure for our resources on the user's machine. It will create directories if the directories are not already present, so that the user's device is ready for our resources to be stored on it.
