@@ -20,3 +20,11 @@ It holds strings that represent the path to directories in our directory structu
 ### Properties
 
 **`GetPaths:`** An `IEnumerable<string>` containing the fields mentioned above.
+
+---
+
+|--- Root Folder
+     |--- Images Folder
+          |--- Languages Folder
+          |--- Frameworks Folder
+          |--- Tools Folder
