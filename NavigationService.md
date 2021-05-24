@@ -13,7 +13,8 @@ This will be passed in through the constructor of `NavigationService`.
 
 - **`INavigation Navigation`**: Set to _navigation.Value, this is the instance of `Xamarin.Forms.INavigation` that we use in this class to perform navigation, so that we don't have to go through the `Lazy<T>` wrapper (eg: `_navigation.Value.PopAsync();`)
 
-- **`Dictionary<Type, Func<Page>> _pageFactories`**: This is a dictionary that maps a subtype of `ViewModelBase` to a `Func<Page>` delegate. Its purpose is to provide the correct `Xamarin.Forms.Page` provided a ViewModel.
+- **`Dictionary<Type, Func<Page>> _pageFactories`**: This is a dictionary that maps a subtype of `ViewModelBase` to a `Func<Page>` delegate. Its purpose is to provide the correct `Xamarin.Forms.Page` provided a ViewModel.  
+The `Func<Page>` delegate will contain setup logic for the view involving creation of the ViewModel and the setting of the BindingContext as well.
 
 ### Methods
 
