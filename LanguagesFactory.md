@@ -12,3 +12,6 @@ This class is used for the creation and setup of Language instances, this includ
 
 ---
 
+- **`CreateLanguages()`**: Returns an `IEnumerable<Language>` of the `Language` instances that have been created and set up.
+
+- **`CreateLanguage<T>()`**: Returns a `Language` instance of type `T` that has been set up with the proper Image path corresponding to its type.
