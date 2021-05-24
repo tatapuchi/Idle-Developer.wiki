@@ -11,3 +11,5 @@ It contains 3 fields:
 - **`Dictionary<Type, Func<Page>> _pageFactories`**:
 
 register -> adds to dictionary
+
+getpage -> returns page
