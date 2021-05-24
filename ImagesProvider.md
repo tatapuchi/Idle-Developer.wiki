@@ -12,6 +12,8 @@ This class contains multiple strings containing the paths to various resources.
 
 ### Methods
 
+---
+
 - **`GetResourceNameOrFallBack<T>()`**: Returns the resource path that matches the type provided in the type parameter.
 
 - **`GetStream(string resourceName)`**: Returns a stream for a specified resource. The path to the resource is specified as a parameter.
