@@ -1,0 +1,2 @@
+All ViewModels derive from the ViewModelBase base class.
+This class defines methods for the INotifyPropertyChanging and INotifyPropertyChanged interfaces, it also defines a SetProperty<T> method that should be used in place of `backingField = value;` in setters.
