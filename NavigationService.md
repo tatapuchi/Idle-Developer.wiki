@@ -8,9 +8,9 @@ NavigationService is a class that handles the navigation of views, it creates an
 
 It contains 3 fields:
 
-- **`Lazy<INavigation> _navigation`**:
+- **`Lazy<INavigation> _navigation`**: A lazily initialized instance of `Xamarin.Forms.INavigation`. We have it lazily initialized as we want to defer object creation until `Application.Current.MainPage.Navigation` is no longer null, so that we actually have something to work with.
 
-- **`Lazy<INavigation> Navigation`**:
+- **`Lazy<INavigation> Navigation`**: Set to _navigation.Value, this is the instance of `Xamarin.Forms.INavigation` that we use in this class to perform navigation.
 
 - **`Dictionary<Type, Func<Page>> _pageFactories`**: This is a dictionary that maps a subtype of `ViewModelBase` to a `Func<Page>` delegate. Its purpose is to provide the correct `Xamarin.Forms.Page` provided a ViewModel.
 
