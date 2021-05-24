@@ -13,7 +13,7 @@
 [[Interfaces]]
 
 ## Logic
-[[LanguageVMs]]
+[[ViewModels]]
 
 [[RangeObservableCollection]]
 
