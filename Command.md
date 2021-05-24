@@ -1,1 +1,1 @@
-A wrapper for the Xamarin.Forms.Command class, as we do not have the dependency in Idle.Logic
+A wrapper for the `Xamarin.Forms.Command` class, as we do not have the dependency in `Idle.Logic`
