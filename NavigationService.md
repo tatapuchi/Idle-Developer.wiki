@@ -10,7 +10,7 @@ It contains 3 fields:
 
 - **`Lazy<INavigation> _navigation`**: A lazily initialized instance of `Xamarin.Forms.INavigation`. We have it lazily initialized as we want to defer object creation until `Application.Current.MainPage.Navigation` is no longer null, so that we actually have something to work with.
 
-- **`Lazy<INavigation> Navigation`**: Set to _navigation.Value, this is the instance of `Xamarin.Forms.INavigation` that we use in this class to perform navigation.
+- **`INavigation Navigation`**: Set to _navigation.Value, this is the instance of `Xamarin.Forms.INavigation` that we use in this class to perform navigation.
 
 - **`Dictionary<Type, Func<Page>> _pageFactories`**: This is a dictionary that maps a subtype of `ViewModelBase` to a `Func<Page>` delegate. Its purpose is to provide the correct `Xamarin.Forms.Page` provided a ViewModel.
 
@@ -28,3 +28,9 @@ It gets the corresponding `Func<Page>` delegate to the `TViewModel` key. It then
 It calls `GetPage<TViewModel>()` to get the page to navigate to, does so, and returns the bindingcontext of said page.
 
 - **`PushModalAsync<TViewModel>(bool animated)`**: Modal version of `PushAsync<TViewModel>(bool animated)`.
+
+- **`PopAsync(bool animated)`**: Simply calls `PopAsync()` under the hood.
+
+- **`PopModalAsync(bool animated)`**: Simply calls `PopModalAsync()` under the hood.
+
+- **`PopToRootAsync(bool animated)`**: Simply calls `PopToRootAsync()` under the hood.
