@@ -23,3 +23,8 @@ It adds a `Func<Page>` delegate as the value of the `TViewModel` key.
 
 - **`GetPage<TViewModel>()`**: This method returns an instance of Xamarin.Forms.Page.  
 It gets the corresponding `Func<Page>` delegate to the `TViewModel` key. It then invokes the delegate and returns the resulting `Page` instance.
+
+- **`PushAsync<TViewModel>(bool animated)`**: This method navigates to a new page and returns a `Task<TViewModel>`.
+It calls `GetPage<TViewModel>()` to get the page to navigate to, does so, and returns the bindingcontext of said page.
+
+- **`PushModalAsync<TViewModel>(bool animated)`**: Modal version of `PushAsync<TViewModel>(bool animated)`.
