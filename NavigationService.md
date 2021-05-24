@@ -12,7 +12,8 @@ It contains 3 fields:
 
 - **`Lazy<INavigation> Navigation`**:
 
-- **`Dictionary<Type, Func<Page>> _pageFactories`**:
+- **`Dictionary<Type, Func<Page>> _pageFactories`**: This is a dictionary that maps a subtype of `ViewModelBase` to a `Func<Page>` delegate.  
+Its purpose is to provide the correct `Xamarin.Forms.Page` provided a ViewModel.
 
 ### Methods
 
