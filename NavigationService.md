@@ -1,5 +1,7 @@
 NavigationService is a class that handles the navigation of views, it creates and performs setup on the viewmodels of a view, and navigates to said view.
 
+This allows us to navigate around views from our ViewModels, allowing us to follow the `Command` pattern.
+
 ## Members
 
 ### Fields
