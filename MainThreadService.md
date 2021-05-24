@@ -14,7 +14,7 @@ Wrapper service for `Xamarin.Forms.MainThread` static methods, meant to be injec
 
 - **`GetMainThreadSynchronizationContextAsync()`**: Wraps `Xamarin.Essentials.MainThread.GetMainThreadSynchronizationContextAsync()`
 
-- **``BeginInvokeOnMainThread(Action action)`**: Wraps `Xamarin.Essentials.MainThread.BeginInvokeOnMainThread()`
+- **`BeginInvokeOnMainThread(Action action)`**: Wraps `Xamarin.Essentials.MainThread.BeginInvokeOnMainThread()`
 
 - **`InvokeOnMainThreadAsync(Action action)`** Wraps `Xamarin.Essentials.MainThread.InvokeOnMainThreadAsync()`
 
