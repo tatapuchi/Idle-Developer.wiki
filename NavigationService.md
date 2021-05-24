@@ -8,7 +8,8 @@ NavigationService is a class that handles the navigation of views, it creates an
 
 It contains 3 fields:
 
-- **`Lazy<INavigation> _navigation`**: A lazily initialized instance of `Xamarin.Forms.INavigation`. We have it lazily initialized as we want to defer object creation until `Application.Current.MainPage.Navigation` is no longer null, so that we actually have something to work with.
+- **`Lazy<INavigation> _navigation`**: A lazily initialized instance of `Xamarin.Forms.INavigation`. We have it lazily initialized as we want to defer object creation until `Application.Current.MainPage.Navigation` is no longer null, so that we actually have something to work with.  
+This will be passed in through the constructor of `NavigationService`.
 
 - **`INavigation Navigation`**: Set to _navigation.Value, this is the instance of `Xamarin.Forms.INavigation` that we use in this class to perform navigation, so that we don't have to go through the `Lazy<T>` wrapper (eg: `_navigation.Value.PopAsync();`)
 
